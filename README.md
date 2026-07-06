@@ -1,4 +1,4 @@
-# My-First-Day-Of-Journey
+# JOURNEY-PROCESS
 
 # 🚀 Road to AI Engineer
 
