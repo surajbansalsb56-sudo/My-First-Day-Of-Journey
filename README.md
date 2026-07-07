@@ -18,4 +18,5 @@ This repository documents my journey from beginner to AI Engineer.
 ## Progress
 
 - ✅ Day 1 Completed
-- ⏳ Day 2 In Progress
+- ✅ Day 2 Complete
+- ⌛ Day 3 In Progress
