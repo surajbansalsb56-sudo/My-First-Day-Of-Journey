@@ -27,4 +27,4 @@ This repository documents my journey from beginner to AI Engineer.
 - ⌛ Day 8 InComplete
 - ⌛ Day 9 InComplete
 - ⌛ Day 10 InComplete
- -⌛ Day 11 InComplete
+- ⌛ Day 11 InComplete
